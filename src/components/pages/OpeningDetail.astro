@@ -69,6 +69,16 @@ const blocks = [
         </section>
       )}
 
+      {o.document && (
+        <section>
+          <h2>{t('opportunities.documentTitle')}</h2>
+          <ul class="opening-documents">
+            <li><a href={o.document.fr} target="_blank" rel="noopener" hreflang="fr">{t('opportunities.documentFr')}</a></li>
+            <li><a href={o.document.en} target="_blank" rel="noopener" hreflang="en">{t('opportunities.documentEn')}</a></li>
+          </ul>
+        </section>
+      )}
+
       <p class="opening-apply">
         <a class="btn" href={`${href(lang, 'contact')}?o=${o.type}`}>{t('opportunities.apply')} →</a>
       </p>

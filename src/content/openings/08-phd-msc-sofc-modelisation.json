@@ -1,0 +1,29 @@
+{
+  "title": {
+    "fr": "Doctorat et maîtrise — Simulation multi-échelle des piles à combustible à oxyde solide pour le réseau électrique",
+    "en": "Doctorate and master's — Multi-scale simulation of solid oxide fuel cells for power grid applications"
+  },
+  "type": "phd",
+  "status": "open",
+  "order": 8,
+  "summary": {
+    "fr": "Les systèmes réversibles à oxyde solide (rSOC) fonctionnent tantôt en électrolyseur (SOEC) pour produire de l'hydrogène, tantôt en pile à combustible (SOFC) pour produire de l'électricité — une voie prometteuse pour le stockage de longue durée et l'intégration des renouvelables au réseau. Ce projet, mené avec l'INRS et Hydro-Québec, développe des modèles multiphysiques des transferts de matière, de chaleur et de charge, de la cellule au système complet, avec une attention particulière aux transitions entre les modes SOFC et SOEC. Les modèles seront validés sur les bancs d'essai de l'équipe, dont le banc multicarburants. Un poste au doctorat et un poste à la maîtrise en génie électrique sont offerts.",
+    "en": "Reversible solid oxide systems (rSOCs) run alternately as an electrolyser (SOEC) to produce hydrogen and as a fuel cell (SOFC) to generate electricity — a promising route to long-duration storage and to integrating renewables into the grid. This project, run with INRS and Hydro-Québec, develops multiphysical models of mass, heat and charge transfer, from the single cell to the complete system, with particular attention to transitions between SOFC and SOEC modes. The models will be validated on the team's test benches, including the multifuel bench. One doctoral and one master's position in electrical engineering are offered."
+  },
+  "profile": {
+    "fr": "Formation en génie chimique, mécanique ou électrique, en matériaux, en électrochimie ou en chimie. Le projet consiste à concevoir un modèle dynamique et rapide à partir des données du banc d'essai multicarburants et des résultats de simulations électrochimiques-électriques. Inscription à la maîtrise ou au doctorat en génie électrique à l'UQTR, au sein de l'UMR INRS-UQTR. Début en janvier 2027, ou dès que possible.",
+    "en": "A background in chemical, mechanical or electrical engineering, materials, electrochemistry or chemistry. The project is to design a fast dynamic model from multifuel test-bench data and the results of electrochemical-electrical simulations. Enrolment in the master's or doctoral program in electrical engineering at UQTR, within the UMR INRS-UQTR. Start in January 2027, or as soon as possible."
+  },
+  "funding": {
+    "fr": "Bourse d'études ou salaire offert. Le projet se déroule à l'UMR INRS-UQTR sur les matériaux et les technologies pour la transition énergétique, à l'Institut de recherche sur l'hydrogène.",
+    "en": "A scholarship or salary is offered. The project is based at the UMR INRS-UQTR on materials and technologies for the energy transition, at the Hydrogen Research Institute."
+  },
+  "supervisor": {
+    "fr": "Kodjo Agbossou (direction) et François Allard, INRS (codirection). Pour postuler, vous pouvez aussi écrire directement au professeur Allard (francois.allard@inrs.ca) avec lettre, CV et relevés de notes.",
+    "en": "Kodjo Agbossou (supervisor) and François Allard, INRS (co-supervisor). To apply, you may also write directly to Prof. Allard (francois.allard@inrs.ca) with a letter, CV and transcripts."
+  },
+  "document": {
+    "fr": "/documents/openings/sofc-modelisation-inrs-uqtr-hq-fr.pdf",
+    "en": "/documents/openings/sofc-modelisation-inrs-uqtr-hq-en.pdf"
+  }
+}

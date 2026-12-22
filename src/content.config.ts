@@ -147,6 +147,9 @@ const openings = defineCollection({
     funding: bilingual.optional(),
     // ISO date; only meaningful for a dated vacancy.
     deadline: z.string().optional(),
+    // The full posting as a PDF, one per language: paths served from public/,
+    // e.g. /documents/openings/x-fr.pdf. The page links both versions.
+    document: bilingual.optional(),
     order: z.number().default(50),
   }),
 });
